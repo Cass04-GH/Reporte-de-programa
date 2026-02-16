@@ -22,7 +22,7 @@ El objetivo es comparar su rendimiento mediante pruebas controladas utilizando d
   - csv
   - pathlib
 
-(Todas son parte de la librería estándar de Python)
+
 
 ---
 
