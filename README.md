@@ -1,6 +1,6 @@
 # Comparación de Algoritmos de Ordenamiento: Bubble Sort vs QuickSort
 
-## 📌 Descripción y Objetivo
+## Descripción y Objetivo
 
 Este proyecto implementa y evalúa dos algoritmos de ordenamiento en Python:
 
@@ -11,7 +11,7 @@ El objetivo es comparar su rendimiento mediante pruebas controladas utilizando d
 
 ---
 
-## ⚙️ Requisitos
+##  Requisitos
 
 - Python 3.10 o superior
 - VS Code (recomendado)
@@ -26,7 +26,7 @@ El objetivo es comparar su rendimiento mediante pruebas controladas utilizando d
 
 ---
 
-## ▶️ Cómo ejecutar el programa
+## Cómo ejecutar el programa
 
 1. Clonar el repositorio o descargarlo.
 2. Abrir la carpeta del proyecto en VS Code.
